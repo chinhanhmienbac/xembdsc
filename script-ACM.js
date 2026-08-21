@@ -3233,10 +3233,8 @@ window.saveExecutionEdits = async function() {
 };
 // === KẾT THÚC hàm cho nút sửa ===
 
-    window.uploadPdfForExecution = function(timestampKey) {
-        window.openExecutionProfile(timestampKey);
-    };
-window.openExecutionProfile = async function(timestampKey) {
+   
+window.uploadPdfForExecution = async function(timestampKey) {
     if (!isAuthenticated) return showAuthError();
 
     const tsKey = String(timestampKey);
