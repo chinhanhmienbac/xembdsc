@@ -1814,7 +1814,7 @@ sourceStructureUpdates[`Tonghop/Thongtinnguon/${loaiChai}/${nCT_id}/${nhCT_id}/_
                     let a5Cell = activeSheet.cell("A5"); if (a5Cell.value()) { let txt3 = String(a5Cell.value()); a5Cell.value(txt3.split("aaa").join(aaa).split("bbb").join(bbb).split("mm").join(mm).split("yyyy").join(yyyy)); } 
                     let a6Cell = activeSheet.cell("A6"); if (a6Cell.value()) { let txt4 = String(a6Cell.value()); a6Cell.value(txt4.split("aaa").join(aaa)); }
                     
-                    let cnObjHuy2 = danhSachChiNhanh.find(c => c.id === summary.chiNhanhSD); 
+                    let cnObjHuy2 = danhSachChiNhanh.find(c => c.id === chiNhanhSD); 
                     let cnNameHuy2 = cnObjHuy2 ? cnObjHuy2.ten : "";
                     let a8Cell = activeSheet.cell("A8"); 
                     if (a8Cell.value()) { let txt8 = String(a8Cell.value()); a8Cell.value(txt8.split("chinhanhSD").join(cnNameHuy2)); }
