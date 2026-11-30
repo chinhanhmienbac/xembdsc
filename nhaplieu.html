@@ -1,4 +1,4 @@
-
+﻿
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -133,7 +133,7 @@
 
             <div style="display: flex; gap: 15px; align-items: center; margin-top: 10px;">
                 <button class="primary-btn" style="margin-top: 0; flex: 2;" onclick="window.runProcess()" id="mainProcessBtn">Xử Lý Kiểm định (√)</button>
-                <label style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: bold; color: #007bff; background: #e6f2ff; border: 1px solid #007bff; border-radius: 5px; padding: 10px; cursor: pointer; margin-bottom: 0;">
+                <label title="Tích chọn để gộp chung chai tuổi thọ trên 20 năm và dưới 20 năm vào cùng 1 sheet" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: bold; color: #007bff; background: #e6f2ff; border: 1px solid #007bff; border-radius: 5px; padding: 10px; cursor: pointer; margin-bottom: 0;">
                     <input type="checkbox" id="gopDanhSachCb" checked style="width: 20px; height: 20px; cursor: pointer;"> Gộp danh sách
                 </label>
             </div>
@@ -1941,7 +1941,7 @@ sourceStructureUpdates[`Tonghop/Thongtinnguon/${loaiChai}/${nCT_id}/${nhCT_id}/_
             
             // Hiện hộp thoại hỏi lựa chọn trước khi tải dữ liệu (Chỉ hỏi nếu không phải luồng Hủy)
             if (!isHuy) {
-                isGopDanhSach = confirm("TÙY CHỌN ĐỊNH DẠNG XUẤT EXCEL:\n\n👉 Nhấn [ OK ]: Gộp chung danh sách vào 1 sheet.\n👉 Nhấn [ Cancel ]: Tách riêng 2 sheet Trên/Dưới 20 năm.");
+                isGopDanhSach = confirm("TÙY CHỌN ĐỊNH DẠNG XUẤT EXCEL:\n\n👉 Nhấn [ OK ]: Gộp chung danh sách vào 1 sheet.\n👉 Nhấn [ Hủy ]: Tách riêng 2 sheet Trên/Dưới 20 năm.");
             }
 
             const loading = document.getElementById('historyLoading'); 
